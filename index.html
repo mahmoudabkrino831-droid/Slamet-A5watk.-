@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الحضور والغياب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>نموذج تسجيل الحضور والغياب</h2>
+        <form id="attendanceForm">
+            <label>الاسم:</label>
+            <input type="text" name="name" required><br>
+            
+            <label>الرقم:</label>
+            <input type="text" name="number" required><br>
+            
+            <label>تاريخ الميلاد:</label>
+            <input type="date" name="birthday" required><br>
+            
+            <label>QR:</label>
+            <input type="text" name="qr" required><br>
+            
+            <button type="submit">تسجيل</button>
+        </form>
+        <p id="message"></p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
